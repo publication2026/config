@@ -64,8 +64,8 @@ We appreciate your trust and look forward to helping you.
 ## Contact Information
 
 - **Application:** Lucky POS
-- **Developer:** [MR. SUSHIL]
-- **Email:** [publicationwork2026@gmail.com]
+- **Developer:** [ MR. SUSHIL ]
+- **Email:** [ publicationwork2026@gmail.com ]
 
 For details on how your information is handled, please read our [Privacy Policy](privacy-policy.md).
 
