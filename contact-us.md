@@ -32,7 +32,7 @@ Have something to ask? Fill out the contact form and provide a few details so we
 
 | Field | Description |
 |---|---|
-| **Full Name** | SUSHIL KUMAR GUPTA. |
+| **Full Name** | MOHAMMAD FAIZAN. |
 | **Email Address** | publicationwork2026@gmail.com . |
 | **Subject** | Select the purpose of your enquiry: Customer Support, Technical Support, or General Enquiry. |
 | **Message** | Describe your question or issue in detail. For technical issues, include your device model, Android version, and printer model if relevant. |
@@ -64,7 +64,7 @@ We appreciate your trust and look forward to helping you.
 ## Contact Information
 
 - **Application:** Lucky POS
-- **Developer:** [ MR. SUSHIL ]
+- **Developer:** [ MR.FAIZAN ]
 - **Email:** [ publicationwork2026@gmail.com ]
 
 For details on how your information is handled, please read our [Privacy Policy](privacy-policy.md).
