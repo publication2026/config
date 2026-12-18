@@ -32,12 +32,10 @@ Have something to ask? Fill out the contact form and provide a few details so we
 
 | Field | Description |
 |---|---|
-| **Full Name** | Enter your full name. |
-| **Email Address** | Enter your email address. |
+| **Full Name** | SUSHIL KUMAR GUPTA. |
+| **Email Address** | publicationwork2026@gmail.com . |
 | **Subject** | Select the purpose of your enquiry: Customer Support, Technical Support, or General Enquiry. |
 | **Message** | Describe your question or issue in detail. For technical issues, include your device model, Android version, and printer model if relevant. |
-
-**[Send Message]**
 
 We aim to review and respond to enquiries as soon as reasonably possible.
 
@@ -66,11 +64,8 @@ We appreciate your trust and look forward to helping you.
 ## Contact Information
 
 - **Application:** Lucky POS
-- **Developer / Company:** [Your Company Name]
-- **Email:** [Your Official Support Email]
-- **Website:** [Your Website URL]
-- **Address:** [Your Business Address]
-- **Business Hours:** [Your Support Hours]
+- **Developer:** [MR. SUSHIL]
+- **Email:** [publicationwork2026@gmail.com]
 
 For details on how your information is handled, please read our [Privacy Policy](privacy-policy.md).
 
