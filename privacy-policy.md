@@ -2,7 +2,7 @@
 
 **Effective Date:** 18 December 2026
 **Application Name:** Lucky POS
-**Developer / Company:** [Your Company Name]
+**Developer:** [ MR. SUSHIL ]
 
 ---
 
@@ -120,10 +120,8 @@ When changes are made, the updated policy will be published with a revised Effec
 If you have any questions, concerns, or requests regarding this Privacy Policy or how your information is handled, please contact us:
 
 - **Application:** Lucky POS
-- **Developer / Company:** [Your Company Name]
-- **Email:** [Your Official Support Email]
-- **Website:** [Your Website URL]
-- **Address:** [Your Business Address]
+- **Developer:** [ MR. SUSHIL ]
+- **Email:** [ publicationwork2026@gmail.com ]
 
 ---
 
