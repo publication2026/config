@@ -2,7 +2,7 @@
 
 **Effective Date:** 18 December 2026
 **Application Name:** Lucky POS
-**Developer:** [ MR. SUSHIL ]
+**Developer:** [ MR. FAIZAN ]
 
 ---
 
@@ -120,7 +120,7 @@ When changes are made, the updated policy will be published with a revised Effec
 If you have any questions, concerns, or requests regarding this Privacy Policy or how your information is handled, please contact us:
 
 - **Application:** Lucky POS
-- **Developer:** [MR. SUSHIL]
+- **Developer:** [MR.FAIZAN]
 - **Email:** [publicationwork2026@gmail.com]
 
 ---
